@@ -1,3 +1,5 @@
+# El video del trabajo está en: https://youtu.be/8-zPxIQxtH4
+
 # TecnoStock - MVP Sistema de Inventario
 
 Aplicación web para gestionar productos, categorías y movimientos de inventario (entradas y salidas) con control de stock y alertas de reposición.
